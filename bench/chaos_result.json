@@ -1,0 +1,239 @@
+{
+  "kills": 3,
+  "events_fired": 20,
+  "real_crashes": 10,
+  "real_crashes_with_exactly_one_ambulance": 10,
+  "lost": 0,
+  "double_dispatches": 0,
+  "duplicate_order_messages": 0,
+  "harmless_events": 10,
+  "harmless_with_ambulance": 0,
+  "impact_to_dispatch_s": [
+    12.0,
+    14.0,
+    15.5,
+    18.4,
+    24.0,
+    24.3,
+    24.5,
+    29.0,
+    30.4,
+    85.0
+  ],
+  "rows": [
+    {
+      "kind": "crash",
+      "rider": "R08",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 24.3,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "pothole",
+      "rider": "R04",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 26 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "slide",
+      "rider": "R16",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 18.4,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "speed_breaker",
+      "rider": "R02",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 44 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "crash_silent",
+      "rider": "R23",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 30.4,
+      "reason": "device silent for 8 s after the impact"
+    },
+    {
+      "kind": "parked_drop",
+      "rider": "R05",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "bike was parked with ignition off (tipped over, nobody riding)"
+    },
+    {
+      "kind": "crash",
+      "rider": "R07",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 24.5,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "pothole",
+      "rider": "R10",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 36 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "fall_ok",
+      "rider": "R06",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider tapped \"I'm OK\""
+    },
+    {
+      "kind": "crash",
+      "rider": "R11",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 15.5,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "speed_breaker",
+      "rider": "R04",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 26 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "slide",
+      "rider": "R24",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 12.0,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "pothole",
+      "rider": "R03",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 35 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "crash",
+      "rider": "R04",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 14.0,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "parked_drop",
+      "rider": "R06",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "bike was parked with ignition off (tipped over, nobody riding)"
+    },
+    {
+      "kind": "crash_silent",
+      "rider": "R13",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 85.0,
+      "reason": "device silent for 8 s after the impact"
+    },
+    {
+      "kind": "pothole",
+      "rider": "R12",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 31 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "crash",
+      "rider": "R22",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 29.0,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    },
+    {
+      "kind": "speed_breaker",
+      "rider": "R17",
+      "needs_help": false,
+      "status": "DISMISSED",
+      "ambulances_sent": 0,
+      "impact_to_dispatch_s": null,
+      "reason": "rider kept riding at 31 km/h, upright (pothole or speed breaker)"
+    },
+    {
+      "kind": "slide",
+      "rider": "R14",
+      "needs_help": true,
+      "status": "CONFIRMED",
+      "ambulances_sent": 1,
+      "impact_to_dispatch_s": 24.0,
+      "reason": "rider still down 12 s after impact, no 'I'm OK' tap"
+    }
+  ],
+  "timeline": [
+    "[t+  0.3s] topics created with prefix chaos5c5bc_",
+    "[t+  0.3s] started dispatcher (pid 4116)",
+    "[t+  0.3s] started verifier (pid 4117)",
+    "[t+  0.3s] started detector (pid 4118)",
+    "[t+  0.3s] started simulator (pid 4119)",
+    "[t+ 14.4s] fired crash",
+    "[t+ 17.4s] fired pothole",
+    "[t+ 20.4s] fired slide",
+    "[t+ 23.4s] fired speed_breaker",
+    "[t+ 23.4s] KILLED verifier with SIGKILL (pid 4117), no clean shutdown",
+    "[t+ 26.4s] fired crash_silent",
+    "[t+ 29.4s] fired parked_drop",
+    "[t+ 32.4s] fired crash",
+    "[t+ 35.4s] fired pothole",
+    "[t+ 35.4s] started verifier (pid 4139)",
+    "[t+ 38.4s] fired fall_ok",
+    "[t+ 41.4s] fired crash",
+    "[t+ 41.4s] KILLED dispatcher with SIGKILL (pid 4116), no clean shutdown",
+    "[t+ 44.4s] fired speed_breaker",
+    "[t+ 47.4s] fired slide",
+    "[t+ 50.4s] fired pothole",
+    "[t+ 53.5s] fired crash",
+    "[t+ 53.5s] started dispatcher (pid 4226)",
+    "[t+ 56.5s] fired parked_drop",
+    "[t+ 59.5s] fired crash_silent",
+    "[t+ 59.5s] KILLED detector with SIGKILL (pid 4118), no clean shutdown",
+    "[t+ 62.5s] fired pothole",
+    "[t+ 65.5s] fired crash",
+    "[t+ 65.5s] started detector (pid 4231)",
+    "[t+ 68.5s] fired speed_breaker",
+    "[t+ 71.5s] fired slide",
+    "[t+ 74.5s] wave done; letting the pipeline settle for 75 s"
+  ]
+}
